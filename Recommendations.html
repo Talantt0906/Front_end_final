@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RADAR | Recommendations</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Recommendations.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body style="background-color: #000; color: #fff;">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 py-3">
+        <a class="navbar-brand fw-bold" href="home.html">RADAR</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link fs-5" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 active" aria-current="page" href="Recommendations.html">Recommendations</a></li>
+                <li class="nav-item"><a class="nav-link fs-5" href="genres.html">Genres</a></li>
+                <li class="nav-item"><a class="nav-link fs-5" href="playlist.html">Playlist</a></li>
+                <li class="nav-item"><a class="nav-link fs-5" href="contact.html">Contact</a></li>
+            </ul>
+
+            <form class="mx-auto d-flex align-items-center" role="search">
+                <input class="form-control me-2" style="width: 300px;" type="search" placeholder="Search notes..." aria-label="Search">
+                <button class="btn btn-outline-light" type="submit">Search</button>
+            </form>
+            <div class="form-check form-switch ms-4">
+         <input class="form-check-input" type="checkbox" id="theme-switch" role="switch" aria-label="Toggle Dark/Light Mode">
+         <label class="form-check-label text-white" for="theme-switch">
+        <span id="theme-icon">🌙</span> </label>
+      </div>
+        </div>
+    </nav>
+    
+    <main class="container mt-5">
+        <h1 class="mb-4 text-success">Personalized Recommendations</h1>
+
+        <div class="row">
+
+            <section class="col-lg-8 mb-5">
+    <h2>Your Weekly Mix</h2>
+    <p class="text-muted">A blend of new releases and classic tracks based on your recent listening history.</p>
+
+    <div id="recommendation-list">
+        
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/re1.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Runaway</h5>
+                <p class="mb-0 text-muted small">Kanye West • My Beautiful Dark Twisted Fantasy</p>
+                <p class="mb-0 small text-success">Recommended because you like Kanye</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/s6.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Always</h5>
+                <p class="mb-0 text-muted small">Daniel Caesar • NEVER ENOUGH</p>
+                <p class="mb-0 small text-success">Recommended because you like R&B</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+        
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/re3.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">SICKO MODE</h5>
+                <p class="mb-0 text-muted small">Travis Scott • ASTROWORLD</p>
+                <p class="mb-0 small text-success">Recommended because you like UTOPIA</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/al4.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Cookie</h5>
+                <p class="mb-0 text-muted small">NewJeans • 1st EP 'New Jeans'</p>
+                <p class="mb-0 small text-success">Recommended because you like K-Pop</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+        
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/re5.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">God's Plan</h5>
+                <p class="mb-0 text-muted small">Drake • Scorpion</p>
+                <p class="mb-0 small text-success">Recommended because you like Hip-Hop</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/re6.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">How sweet</h5>
+                <p class="mb-0 text-muted small">NewJeans • How sweet EP.</p>
+                <p class="mb-0 small text-success">Recommended based on your 2023 history</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+        
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/re7.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Falling Behind</h5>
+                <p class="mb-0 text-muted small">Laufey</p>
+                <p class="mb-0 small text-success">Recommended for a Chill mood</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/al8.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Nights</h5>
+                <p class="mb-0 text-muted small">Frank Ocean • Blond</p>
+                <p class="mb-0 small text-success">Recommended classic track</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+        
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/re9.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Life Is Good</h5>
+                <p class="mb-0 text-muted small">Future ft. Drake</p>
+                <p class="mb-0 small text-success">Recommended because you like Future & Drake</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/re10.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">N95</h5>
+                <p class="mb-0 text-muted small">Kendrick Lamar • Mr. Morale & The Big Steppers</p>
+                <p class="mb-0 small text-success">Recommended because you like DAMN.</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+        
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/re11.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Timeless</h5>
+                <p class="mb-0 text-muted small">The Weeknd ft. PlayBoi Carti</p>
+                <p class="mb-0 small text-success">Recommended for a party mood</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/s1.JPEG" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Super Natural</h5>
+                <p class="mb-0 text-muted small">NewJeans</p>
+                <p class="mb-0 small text-success">Trending Now in K-Pop</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+        
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/s10.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Pink Matter</h5>
+                <p class="mb-0 text-muted small">Frank Ocean ft. André 3000 • Channel Orange</p>
+                <p class="mb-0 small text-success">Recommended because you like R&B classics</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/s11.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Wet Dreamz</h5>
+                <p class="mb-0 text-muted small">J. Cole • 2014 Forest Hills Drive</p>
+                <p class="mb-0 small text-success">Recommended throwback track</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+        
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/s5.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">GBP</h5>
+                <p class="mb-0 text-muted small">Centrall Cee & 21Savage • CAN'T RUSH GREATNESS </p>
+                <p class="mb-0 small text-success">Recommended based on your RAP     listening</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/s7.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Who Knows</h5>
+                <p class="mb-0 text-muted small">Daniel Caesar </p>
+                <p class="mb-0 small text-success">Recommended trending RNB track</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+        
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/s8.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Mamacita</h5>
+                <p class="mb-0 text-muted small">Travis Scott</p>
+                <p class="mb-0 small text-success">Recommended for a Chill mood</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/re18.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Hold On, We're Going Home</h5>
+                <p class="mb-0 text-muted small">Drake • Nothing Was the Same</p>
+                <p class="mb-0 small text-success">Recommended because you like older Drake</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+        
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/al6.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Too Late</h5>
+                <p class="mb-0 text-muted small">The Weeknd • After Hours</p>
+                <p class="mb-0 small text-success">Recommended high-energy track</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+
+        <div class="recommendation-item p-3 mb-3 d-flex align-items-center">
+            <img src="images/re20.jpeg" alt="Album Cover" class="reco-img rounded me-3">
+            <div>
+                <h5 class="mb-0">Bound 2</h5>
+                <p class="mb-0 text-muted small">Kanye West • Yeezus</p>
+                <p class="mb-0 small text-success">Recommended classic Hip-Hop</p>
+            </div>
+            <div class="ms-auto"><button class="btn btn-outline-success">Listen</button></div>
+        </div>
+
+    </div>
+</section>
+
+            <aside class="col-lg-4">
+                <h3 class="mb-3">Discovery Filters</h3>
+                
+                <div class="accordion" id="filterAccordion">
+                    
+                    <div class="accordion-item bg-dark border-secondary">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                Filter by Mood
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#filterAccordion">
+                            <div class="accordion-body text-muted">
+                                <a href="#" class="btn btn-outline-secondary btn-sm mb-2">Chill</a>
+                                <a href="#" class="btn btn-outline-secondary btn-sm mb-2">Energy</a>
+                                <a href="#" class="btn btn-outline-secondary btn-sm mb-2">Focus</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item bg-dark border-secondary">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-dark text-white collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                Filter by Era
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#filterAccordion">
+                            <div class="accordion-body text-muted">
+                                <a href="#" class="btn btn-outline-secondary btn-sm mb-2">80s</a>
+                                <a href="#" class="btn btn-outline-secondary btn-sm mb-2">90s</a>
+                                <a href="#" class="btn btn-outline-secondary btn-sm mb-2">2020s</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <h3 class="mt-5 mb-3">Today's Trending</h3>
+                <div class="p-3 bg-secondary bg-opacity-10 rounded text-muted small">
+                    <p>1. Super Natural - NewJeans</p>
+                    <p>2. TSU - Drake</p>
+                </div>
+
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row">
+            
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold text-success">RADAR</h5>
+                <p class="text-muted small">Your exclusive music discovery hub. We are dedicated to finding and recommending the world's latest and hottest music.</p>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="Recommendations.html" class="text-white text-decoration-none small">Recommendations</a></li>
+                    <li><a href="genres.html" class="text-white text-decoration-none small">Genres</a></li>
+                    <li><a href="playlist.html" class="text-white text-decoration-none small">Playlist</a></li>
+                    <li><a href="contact.html" class="text-white text-decoration-none small">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <h5>Contact & Info</h5>
+                <p class="small mb-1">Email: contact@radar.kz</p>
+                <p class="small mb-1"><strong>Student: Altaikan Talant</strong></p>
+                <p class="small"><strong>Group: SE-2434</strong></p>
+            </div>
+            
+        </div>
+        
+        <hr class="border-secondary">
+        
+        <div class="text-center pt-2">
+            <p class="small mb-0">&copy; 2025 RADAR Music. All rights reserved. | Responsive Design using Bootstrap.</p>
+        </div>
+    </div>
+</footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="home.js"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

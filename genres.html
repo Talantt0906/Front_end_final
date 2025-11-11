@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RADAR | Genres</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="genres.css"> 
+    <link rel="stylesheet" href="home.css">
+</head>
+<body style="background-color: #000; color: #fff;">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 py-3">
+        <a class="navbar-brand fw-bold" href="home.html">RADAR</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link fs-5" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link fs-5" href="recommendations.html">Recommendations</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 active" aria-current="page" href="genres.html">Genres</a></li>
+                <li class="nav-item"><a class="nav-link fs-5" href="playlist.html">Playlist</a></li>
+                <li class="nav-item"><a class="nav-link fs-5" href="contact.html">Contact</a></li>
+            </ul>
+
+            <form class="mx-auto d-flex align-items-center" role="search">
+                <input class="form-control me-2" style="width: 300px;" type="search" placeholder="Search notes..." aria-label="Search">
+                <button class="btn btn-outline-light" type="submit">Search</button>
+            </form>
+        </div>
+
+        <div class="form-check form-switch ms-4">
+         <input class="form-check-input" type="checkbox" id="theme-switch" role="switch" aria-label="Toggle Dark/Light Mode">
+          <label class="form-check-label text-white" for="theme-switch">
+        <span id="theme-icon">🌙</span> </label>
+        </div>
+    </nav>
+    
+    <main class="container mt-5">
+        <h1 class="mb-5 text-success text-center">Explore Music Genres</h1>
+
+        <div class="row">
+
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                <div class="genre-card" style="background-image: url('images/g1.jpeg');">
+                    <div class="genre-overlay">
+                        <h3>Hip Hop</h3>
+                        <p>Beats, rhymes, and culture from the streets to the world.</p>
+                        <a href="#" class="btn btn-success btn-sm">Discover</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                <div class="genre-card" style="background-image: url('images/g2.jpeg');">
+                    <div class="genre-overlay">
+                        <h3>R&B</h3>
+                        <p>Rhythm and blues, smooth vocals and soulful melodies.</p>
+                        <a href="#" class="btn btn-success btn-sm">Discover</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                <div class="genre-card" style="background-image: url('images/g3.jpeg');">
+                    <div class="genre-overlay">
+                        <h3>Pop</h3>
+                        <p>The chart-toppers and viral hits of today.</p>
+                        <a href="#" class="btn btn-success btn-sm">Discover</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                <div class="genre-card" style="background-image: url('images/g4.jpeg');">
+                    <div class="genre-overlay">
+                        <h3>K-Pop</h3>
+                        <p>Global sensation with high production value and choreography.</p>
+                        <a href="#" class="btn btn-success btn-sm">Discover</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                <div class="genre-card" style="background-image: url('images/g5.jpeg');">
+                    <div class="genre-overlay">
+                        <h3>Rock</h3>
+                        <p>From classic riffs to modern alternative sounds.</p>
+                        <a href="#" class="btn btn-success btn-sm">Discover</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                <div class="genre-card" style="background-image: url('images/g6.jpeg');">
+                    <div class="genre-overlay">
+                        <h3>Electronic</h3>
+                        <p>Dancefloor anthems and ambient soundscapes.</p>
+                        <a href="#" class="btn btn-success btn-sm">Discover</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                <div class="genre-card" style="background-image: url('images/g7.jpeg');">
+                    <div class="genre-overlay">
+                        <h3>Jazz</h3>
+                        <p>Improvisation and complex harmonies.</p>
+                        <a href="#" class="btn btn-success btn-sm">Discover</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                <div class="genre-card" style="background-image: url('images/g8.jpeg');">
+                    <div class="genre-overlay">
+                        <h3>Classical</h3>
+                        <p>Timeless compositions from centuries past.</p>
+                        <a href="#" class="btn btn-success btn-sm">Discover</a>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row">
+            
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold text-success">RADAR</h5>
+                <p class="text-muted small">Your exclusive music discovery hub. We are dedicated to finding and recommending the world's latest and hottest music.</p>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-white text-decoration-none small">Home</a></li>
+                    <li><a href="Recommendations.html" class="text-white text-decoration-none small">Recommendations</a></li>
+                    <li><a href="playlist.html" class="text-white text-decoration-none small">Playlist</a></li>
+                    <li><a href="contact.html" class="text-white text-decoration-none small">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <h5>Contact & Info</h5>
+                <p class="small mb-1">Email: contact@radar.kz</p>
+                <p class="small mb-1"><strong>Student: Altaikan Talant</strong></p>
+                <p class="small"><strong>Group: SE-2434</strong></p>
+            </div>
+            
+        </div>
+        
+        <hr class="border-secondary">
+        
+        <div class="text-center pt-2">
+            <p class="small mb-0">&copy; 2025 RADAR Music. All rights reserved. | Responsive Design using Bootstrap.</p>
+        </div>
+    </div>
+</footer>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="home.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

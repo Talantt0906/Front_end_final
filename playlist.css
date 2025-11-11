@@ -1,0 +1,32 @@
+.playlist-cover {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.playlist-header {
+    
+    box-shadow: 0 8px 25px rgba(29, 185, 84, 0.1);
+}
+
+
+.table-dark thead th {
+    color: #1DB954; 
+    border-bottom-color: #333;
+}
+
+.table-hover > tbody > tr:hover {
+    --bs-table-bg-hover: #2a2a2a; 
+    color: #fff;
+}
+
+
+
+
+.playlist-add-btn {
+    opacity: 1; 
+    transform: translateX(-5px); 
+    transition: all 0.2s ease-out; 
+}

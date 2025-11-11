@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RADAR | Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body style="background-color: #000; color: #fff;">
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 py-3">
+    <a class="navbar-brand fw-bold" href="#">RADAR</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link fs-5 active" aria-current="page" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link fs-5" href="Recommendations.html">Recommendations</a></li>
+        <li class="nav-item"><a class="nav-link fs-5" href="genres.html">Genres</a></li>
+        <li class="nav-item"><a class="nav-link fs-5" href="playlist.html">Playlist</a></li>
+        <li class="nav-item"><a class="nav-link fs-5" href="contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Search bar -->
+      <form class="mx-auto d-flex align-items-center" role="search">
+        <input class="form-control me-2" style="width: 300px;" type="search" placeholder="Search notes..." aria-label="Search">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+
+      <div class="form-check form-switch ms-4">
+    <input class="form-check-input" type="checkbox" id="theme-switch" role="switch" aria-label="Toggle Dark/Light Mode">
+    <label class="form-check-label text-white" for="theme-switch">
+        <span id="theme-icon">🌙</span> </label>
+      </div>
+  </nav>
+  <div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div id="quote-card" class="p-4 rounded shadow-lg" style="background-color: #1a1a1a; border-left: 5px solid #1DB954;">
+                <h4 class="text-success mb-3">🎵 Advice of the Day</h4>
+                <div id="quote-content">
+                    <p class="lead text-white-50">Loading an inspiring quote...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+ </div>
+
+
+
+  <!-- Hit Songs Section -->
+<section class="hit-songs container">
+<h2>Hit Songs</h2>
+<div class="songs-wrapper">
+<!-- 12 Song Cards -->
+<div class="song-card">
+<img src="images/s1.JPEG" alt="Song 1">
+ <h5>Super Natural</h5><p>NewJeans</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<div class="song-card">
+<img src="images/s2.JPEG" alt="Song 2">
+<h5>TSU</h5><p>Drake</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<div class="song-card">
+<img src="images/s3.JPEG" alt="Song 3">
+<h5>RADAR</h5><p>PlayBoi Carti</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<div class="song-card">
+<img src="images/s4.jpeg" alt="Song 4">
+<h5>Bubble Gum</h5><p>NewJeans</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<div class="song-card">
+<img src="images/s5.jpeg" alt="Song 5">
+<h5>GBP</h5><p>Central Cee</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<div class="song-card">
+<img src="images/s6.jpeg" alt="Song 6">
+<h5>Toronto 2014</h5><p>Daniel Caesar</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<div class="song-card">
+<img src="images/s7.jpeg" alt="Song 7">
+<h5>Rain Down</h5><p>Daniel Caesar</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<div class="song-card">
+<img src="images/s8.jpeg" alt="Song 8">
+<h5>90210</h5><p>Travis Scott</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<div class="song-card">
+<img src="images/s9.jpeg" alt="Song 9">
+<h5>Cool With You</h5><p>NewJeans</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<div class="song-card">
+<img src="images/s10.jpeg" alt="Song 10">
+<h5>Pink Matter</h5><p>Frank Ocean</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<div class="song-card">
+<img src="images/s11.jpeg" alt="Song 11">
+<h5>Love Yourz</h5><p>J.Cole</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<div class="song-card">
+<img src="images/s12.jpeg" alt="Song 12">
+<h5>Like That</h5><p>Future&Kendrick Lamar</p>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+</div>
+<button class="scroll-arrow-left"><svg viewBox="0 0 24 24"><path d="M16 5l-8 7 8 7"/></svg></button>
+<button class="scroll-arrow"><svg viewBox="0 0 24 24"><path d="M8 5l8 7-8 7"/></svg></button>
+</section>
+
+<section class="hit-artists container mt-5">
+  <h2>Hit Artists</h2>
+  
+  <div class="artist-scroller">
+    
+    <div class="artist-track">
+      
+      <div class="artist-circle">
+        <img src="images/a2.jpeg" alt="Artist 1">
+        <p>NewJeans</p>
+      </div>
+      
+      <div class="artist-circle">
+        <img src="images/a4.jpeg" alt="Artist 2">
+        <p>Drake</p>
+      </div>
+      
+      <div class="artist-circle">
+        <img src="images/a6.jpeg" alt="Artist 3">
+        <p>PlayBoi Carti</p>
+      </div>
+      
+      <div class="artist-circle">
+        <img src="images/a7.jpeg" alt="Artist 4">
+        <p>Central Cee</p>
+      </div>
+      
+      <div class="artist-circle">
+        <img src="images/a8.jpeg" alt="Artist 5">
+        <p>Daniel Caesar</p>
+      </div>
+      
+      <div class="artist-circle">
+        <img src="images/a3.jpeg" alt="Artist 6">
+        <p>Travis Scott</p>
+      </div>
+      
+      <div class="artist-circle">
+        <img src="images/a5.jpeg" alt="Artist 7">
+        <p>Frank Ocean</p>
+      </div>
+      
+      <div class="artist-circle">
+        <img src="images/a1.jpeg" alt="Artist 8">
+        <p>J.Cole</p>
+      </div>
+
+      </div>
+  </div>
+</section>
+
+<section class="top-albums container mt-5">
+  <h2>Top Albums</h2>
+  
+  <div class="albums-wrapper">
+    
+    <div class="album-card" data-album-id="a1">
+      <img src="images/al1.jpeg" alt="Album 1 Cover">
+      
+      <div class="album-overlay">
+        <div class="play-indicator">▶</div>
+      </div>
+      
+      <div class="album-info-fixed">
+        <h5>Views</h5>
+        <p>Drake (2016)</p>
+      </div>
+    </div>
+    
+    <div class="album-card" data-album-id="a2">
+      <img src="images/al2.jpeg" alt="Album 2 Cover">
+      <div class="album-overlay">
+        <div class="play-indicator">▶</div>
+      </div>
+      <div class="album-info-fixed">
+        <h5>SOS</h5>
+        <p>SZA (2022)</p>
+      </div>
+    </div>
+    
+    <div class="album-card" data-album-id="a3">
+      <img src="images/al3.jpeg" alt="Album 3 Cover">
+      <div class="album-overlay">
+        <div class="play-indicator">▶</div>
+      </div>
+      <div class="album-info-fixed">
+        <h5>The Melodic Blue</h5>
+        <p>Baby Keem (2021)</p>
+      </div>
+    </div>
+    
+    <div class="album-card" data-album-id="a4">
+      <img src="images/al4.jpeg" alt="Album 4 Cover">
+      <div class="album-overlay">
+        <div class="play-indicator">▶</div>
+      </div>
+      <div class="album-info-fixed">
+        <h5>1st EP New Jeans</h5>
+        <p>NewJeans (2022)</p>
+      </div>
+    </div>
+
+    <div class="album-card" data-album-id="a5">
+      <img src="images/al5.jpeg" alt="Album 5 Cover">
+      <div class="album-overlay">
+        <div class="play-indicator">▶</div>
+      </div>
+      <div class="album-info-fixed">
+        <h5>The Off-Season</h5>
+        <p>J. Cole (2021)</p>
+      </div>
+    </div>
+
+    <div class="album-card" data-album-id="a6">
+      <img src="images/al6.jpeg" alt="Album 6 Cover">
+      <div class="album-overlay">
+        <div class="play-indicator">▶</div>
+      </div>
+      <div class="album-info-fixed">
+        <h5>After Hours</h5>
+        <p>The Weeknd (2020)</p>
+      </div>
+    </div>
+    
+    <div class="album-card" data-album-id="a7">
+      <img src="images/al7.jpeg" alt="Album 7 Cover">
+      <div class="album-overlay">
+        <div class="play-indicator">▶</div>
+      </div>
+      <div class="album-info-fixed">
+        <h5>UTOPIA</h5>
+        <p>Travis Scott (2023)</p>
+      </div>
+    </div>
+
+    <div class="album-card" data-album-id="a8">
+      <img src="images/al8.jpeg" alt="Album 8 Cover">
+      <div class="album-overlay">
+        <div class="play-indicator">▶</div>
+      </div>
+      <div class="album-info-fixed">
+        <h5>Blond</h5>
+        <p>Frank Ocean (2016)</p>
+      </div>
+    </div>
+    
+    <div class="album-card" data-album-id="a9">
+      <img src="images/al9.jpeg" alt="Album 9 Cover">
+      <div class="album-overlay">
+        <div class="play-indicator">▶</div>
+      </div>
+      <div class="album-info-fixed">
+        <h5>DAMN.</h5>
+        <p>Kendrick Lamar (2017)</p>
+      </div>
+    </div>
+
+    <div class="album-card" data-album-id="a10">
+      <img src="images/al10.jpeg" alt="Album 10 Cover">
+      <div class="album-overlay">
+        <div class="play-indicator">▶</div>
+      </div>
+      <div class="album-info-fixed">
+        <h5>CHROMAKOPIA</h5>
+        <p>Tyler the creator (2024)</p>
+      </div>
+    </div>
+    
+  </div>
+  
+  <button class="album-scroll-arrow-left"><svg viewBox="0 0 24 24"><path d="M16 5l-8 7 8 7"/></svg></button>
+  <button class="album-scroll-arrow-right"><svg viewBox="0 0 24 24"><path d="M8 5l8 7-8 7"/></svg></button>
+</section>
+
+<footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row">
+            
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold text-success">RADAR</h5>
+                <p class="text-muted small">Your exclusive music discovery hub. We are dedicated to finding and recommending the world's latest and hottest music.</p>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="Recommendations.html" class="text-white text-decoration-none small">Recommendations</a></li>
+                    <li><a href="genres.html" class="text-white text-decoration-none small">Genres</a></li>
+                    <li><a href="playlist.html" class="text-white text-decoration-none small">Playlist</a></li>
+                    <li><a href="contact.html" class="text-white text-decoration-none small">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <h5>Contact & Info</h5>
+                <p class="small mb-1">Email: contact@radar.kz</p>
+                <p class="small mb-1"><strong>Student: Altaikan Talant</strong></p>
+                <p class="small"><strong>Group: SE-2434</strong></p>
+            </div>
+            
+        </div>
+        
+        <hr class="border-secondary">
+        
+        <div class="text-center pt-2">
+            <p class="small mb-0">&copy; 2025 RADAR Music. All rights reserved. | Responsive Design using Bootstrap.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="home.js"></script> 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  
+</body>
+</html>

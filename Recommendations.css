@@ -1,0 +1,53 @@
+.recommendation-item {
+    border: 1px solid #333; 
+    border-radius: 8px;
+    background-color: #1a1a1a; 
+    transition: background-color 0.3s, border-color 0.3s;
+    cursor: pointer;
+}
+
+.recommendation-item:hover {
+    background-color: #2a2a2a; 
+    border-color: #1DB954; 
+}
+
+.reco-img {
+    width: 60px; 
+    height: 60px;
+    object-fit: cover;
+}
+
+
+.accordion-item, .accordion-button {
+    color: #fff !important;
+}
+.accordion-button:not(.collapsed) {
+    color: #1DB954 !important; 
+    background-color: #0d0d0d !important;
+    box-shadow: none;
+}
+.accordion-button:focus {
+    border-color: #1DB954;
+    box-shadow: 0 0 0 0.25rem rgba(29, 185, 84, 0.25);
+}
+
+
+
+.reco-img {
+    width: 60px;  
+    height: 60px; 
+    object-fit: cover; 
+    border-radius: 8px; 
+}
+
+
+.recommendation-item {
+    border: 1px solid #333;
+    border-radius: 8px;
+    background-color: #1a1a1a;
+    transition: background-color 0.3s, border-color 0.3s;
+    cursor: pointer;
+    display: flex; 
+    align-items: center; 
+}
+
